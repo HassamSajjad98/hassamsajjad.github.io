@@ -1,0 +1,21 @@
+{
+  "flow_per_blower_m3s": 2.2,
+  "nozzle_velocity_ms": 40.0,
+  "pressure_pa": 1400.0,
+  "shaft_kw": 4.529411764705883,
+  "motor_rating_kw": 7.5,
+  "shaft_with_20pct_margin_kw": 5.43529411764706,
+  "conveyor_m_min": 8.0,
+  "vehicle_rate_h": 60.0,
+  "zone_occupancy": 0.65,
+  "point_residence_s": 60,
+  "whole_vehicle_passage_s": 99.0,
+  "reference_kwh": 120784.31372549021,
+  "controlled_kwh": 62517.96078431374,
+  "saved_kwh": 58266.35294117647,
+  "saving_pct": 48.239999999999995,
+  "saved_eur": 10487.943529411765,
+  "avoided_kg": 2913.3176470588237,
+  "estimated_motor_current_a": 13.995239233749817,
+  "active_nozzle_velocity_ms": 36.0
+}

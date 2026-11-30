@@ -1,0 +1,8 @@
+activity_id,action,reduction_pct,annual_net_cost_eur,owner
+S01,Lower carbon steel procurement,45,70000,Procurement
+S02,Steel supplier process improvement,25,20000,Procurement
+S03,Hub supplier renewable energy and process changes,20,10000,Supplier quality
+A01,Gas efficiency programme,25,-12000,Facilities
+A04,Electricity efficiency programme,20,-18000,Operations
+A09,Inbound freight consolidation,20,-8000,Logistics
+S04,Packaging redesign,25,-4000,Engineering
