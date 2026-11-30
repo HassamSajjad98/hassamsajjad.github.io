@@ -1,4 +1,0 @@
-maintenance_type,events_per_vehicle_year,bay_hours_per_event,annual_bay_hours_40_vehicles,preferred_bay
-Routine inspection,4,10,1600,Inspection bay
-Corrective maintenance,2,18,1440,Flexible bay
-Major service,1,40,1600,Heavy bay

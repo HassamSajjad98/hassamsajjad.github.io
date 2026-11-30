@@ -1,6 +1,0 @@
-id,test,method,acceptance_basis
-FAT-01,Equipment mechanical interfaces,Supplier drawings and dimensional checks,Design review sign-off
-FAT-02,Lifting equipment functional test,Qualified supplier test and certification evidence,Accepted results per approved plan
-SAT-01,Workshop services integration,"Air, power and ventilation interface checks",Recorded verification
-SAT-02,Maintenance bay operational trial,Dummy asset walkthrough and sequence review,No unresolved blocking interface issues
-SAT-03,Handover documentation,"As-built drawings, maintenance manuals and training",Accepted by operator
