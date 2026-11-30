@@ -1,0 +1,7 @@
+id,risk,severity_1_5,likelihood_1_5,mitigation,owner
+R01,Heavy lifting interface clash,5,3,"Complete lifting study, exclusions and independent review",Mechanical lead
+R02,Delayed imported equipment,4,4,"Supplier schedule tracking, buffer and expediting",Procurement lead
+R03,Workshop access constraints,4,3,Phased occupation permits and sequencing,Site manager
+R04,Incorrect maintenance bay allocation,3,3,Validate with fleet maintenance planning,Depot engineer
+R05,Commissioning documentation incomplete,4,3,Structured test evidence register and acceptance gates,Commissioning manager
+R06,Personnel exposure to live systems,5,2,"Safety assessment, isolation and qualified work authorization",Safety lead
