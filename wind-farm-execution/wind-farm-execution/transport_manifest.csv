@@ -1,5 +1,0 @@
-component,turbines,units_per_turbine,total_shipments,transport_mode,key_route_review
-Blades,20,3,60,Blade trailer,Geometric envelope and road turning assessment
-Tower sections,20,3,60,Heavy platform trailer,Bridge axle-load and route verification
-Nacelles,20,1,20,Heavy-haul modular trailer,Heavy lift and receiving pad review
-Hubs,20,1,20,Heavy-duty flatbed,Offloading interfaces and storage

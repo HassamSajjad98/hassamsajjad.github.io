@@ -1,7 +1,0 @@
-id,risk,severity_1_5,likelihood_1_5,mitigation,owner
-W01,Blade sweep and turning clearance,5,4,"Route survey, 3D swept-path verification and permits",Logistics manager
-W02,Bridge and pavement loading,5,3,Transport engineer calculations and permits,Transport engineer
-W03,Crane lifting interrupted by wind,5,4,"Lift plan, monitored weather window and stand-down criteria",Lifting manager
-W04,Supplier delivery mismatch,4,4,Rolling lookahead schedule and delivery interface milestones,Procurement manager
-W05,Foundation not released for erection,5,3,Quality hold points and civil readiness gate,Construction manager
-W06,Commissioning punch list backlog,3,4,Evidence tracker and progressive system handover,Commissioning manager
