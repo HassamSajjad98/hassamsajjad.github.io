@@ -1,7 +1,0 @@
-failure,effect,proposed mitigation,severity_1_10,occurrence_1_10,detection_1_10,RPN
-Drive fault,Incomplete drying,Stop line and diagnose,7,3,2,42
-Sensor missed vehicle,Low airflow during passage,Presence plausibility and inspection,6,4,5,120
-Nozzle blockage,Reduced airflow,Pressure trend and inspection,6,4,4,96
-Gantry clearance error,Vehicle collision,Envelope verification and independent protection,10,2,4,80
-Excess vibration,Equipment damage,Vibration monitoring and balancing,8,3,4,96
-Water ingress,Electrical equipment fault,Environmental suitability review,9,3,4,108
