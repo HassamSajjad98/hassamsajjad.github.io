@@ -1,0 +1,21 @@
+id,scope,category,source,quantity,unit,factor,maturity
+A01,1,direct,Natural gas,600000,kWh,GAS,
+A02,1,direct,Company diesel,15000,L,DIESEL,
+A03,1,direct,Refrigerant leaks,8,kg,REF,
+A04,2,electricity,France plant electricity,900000,kWh,ELEC,
+S01,3,1,Steel supplier A,700000,kg,STEEL_A,2
+S02,3,1,Steel supplier B,354882,kg,STEEL_B,4
+S03,3,1,Machined hubs supplier C,50000,unit,HUB,3
+S04,3,1,Packaging supplier D,50000,kg,PACK,4
+S05,3,1,Consumables supplier E,20000,kg,CONS,1
+S06,3,1,Services supplier F,200000,EUR,SERV,2
+A05,3,2,Capital equipment,600000,EUR,CAP,
+A06,3,3,Upstream natural gas,600000,kWh,UPG,
+A07,3,3,Upstream electricity,900000,kWh,UPE,
+A08,3,3,Upstream diesel,15000,L,UPD,
+A09,3,4,Inbound freight,1500000,tkm,TRUCK,
+A10,3,5,Production waste treatment,158232,kg,WASTE,
+A11,3,6,Business travel,100000,pkm,TRAVEL,
+A12,3,7,Employee commuting,300000,pkm,COMMUTE,
+A13,3,9,Customer paid outbound freight,800000,tkm,TRUCK,
+A14,3,12,End of life treatment,967000,kg,EOL,

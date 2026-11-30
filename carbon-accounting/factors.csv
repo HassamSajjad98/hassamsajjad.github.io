@@ -1,0 +1,20 @@
+id,unit,kgco2e_per_unit,boundary,status
+GAS,kWh,0.184,combustion only,illustrative
+DIESEL,L,2.58,combustion only,illustrative
+REF,kg,1430,refrigerant leakage GWP assumption,illustrative
+ELEC,kWh,0.05,location based generation,illustrative
+STEEL_A,kg,2.2,cradle to gate,synthetic supplier PCF
+STEEL_B,kg,1.4,cradle to gate,illustrative average
+HUB,unit,5.5,cradle to gate,synthetic supplier PCF
+PACK,kg,0.8,cradle to gate,illustrative average
+CONS,kg,3,cradle to gate,illustrative average
+SERV,EUR,0.12,upstream services,illustrative spend factor
+CAP,EUR,0.35,capital goods cradle to gate,illustrative spend factor
+UPG,kWh,0.035,upstream gas only,illustrative
+UPE,kWh,0.015,upstream electricity and losses,illustrative
+UPD,L,0.6,upstream diesel only,illustrative
+TRUCK,tkm,0.09,freight lifecycle proxy,illustrative
+WASTE,kg,0.15,waste treatment only,illustrative
+TRAVEL,pkm,0.15,travel proxy,illustrative
+COMMUTE,pkm,0.12,commuting proxy,illustrative
+EOL,kg,0.1,treatment only no recycling credit,illustrative

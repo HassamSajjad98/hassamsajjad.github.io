@@ -1,0 +1,366 @@
+{
+  "totals": {
+    "1": 160.54000000000002,
+    "2": 45.0,
+    "3": 3067.7696
+  },
+  "baseline": 3273.3096,
+  "abatement": 945.8087000000002,
+  "remaining": 2327.5009,
+  "rows": [
+    {
+      "id": "A01",
+      "scope": "1",
+      "category": "direct",
+      "source": "Natural gas",
+      "quantity": "600000",
+      "unit": "kWh",
+      "factor": "GAS",
+      "maturity": "",
+      "tonnes": 110.4
+    },
+    {
+      "id": "A02",
+      "scope": "1",
+      "category": "direct",
+      "source": "Company diesel",
+      "quantity": "15000",
+      "unit": "L",
+      "factor": "DIESEL",
+      "maturity": "",
+      "tonnes": 38.7
+    },
+    {
+      "id": "A03",
+      "scope": "1",
+      "category": "direct",
+      "source": "Refrigerant leaks",
+      "quantity": "8",
+      "unit": "kg",
+      "factor": "REF",
+      "maturity": "",
+      "tonnes": 11.44
+    },
+    {
+      "id": "A04",
+      "scope": "2",
+      "category": "electricity",
+      "source": "France plant electricity",
+      "quantity": "900000",
+      "unit": "kWh",
+      "factor": "ELEC",
+      "maturity": "",
+      "tonnes": 45.0
+    },
+    {
+      "id": "S01",
+      "scope": "3",
+      "category": "1",
+      "source": "Steel supplier A",
+      "quantity": "700000",
+      "unit": "kg",
+      "factor": "STEEL_A",
+      "maturity": "2",
+      "tonnes": 1540.0000000000002
+    },
+    {
+      "id": "S02",
+      "scope": "3",
+      "category": "1",
+      "source": "Steel supplier B",
+      "quantity": "354882",
+      "unit": "kg",
+      "factor": "STEEL_B",
+      "maturity": "4",
+      "tonnes": 496.8348
+    },
+    {
+      "id": "S03",
+      "scope": "3",
+      "category": "1",
+      "source": "Machined hubs supplier C",
+      "quantity": "50000",
+      "unit": "unit",
+      "factor": "HUB",
+      "maturity": "3",
+      "tonnes": 275.0
+    },
+    {
+      "id": "S04",
+      "scope": "3",
+      "category": "1",
+      "source": "Packaging supplier D",
+      "quantity": "50000",
+      "unit": "kg",
+      "factor": "PACK",
+      "maturity": "4",
+      "tonnes": 40.0
+    },
+    {
+      "id": "S05",
+      "scope": "3",
+      "category": "1",
+      "source": "Consumables supplier E",
+      "quantity": "20000",
+      "unit": "kg",
+      "factor": "CONS",
+      "maturity": "1",
+      "tonnes": 60.0
+    },
+    {
+      "id": "S06",
+      "scope": "3",
+      "category": "1",
+      "source": "Services supplier F",
+      "quantity": "200000",
+      "unit": "EUR",
+      "factor": "SERV",
+      "maturity": "2",
+      "tonnes": 24.0
+    },
+    {
+      "id": "A05",
+      "scope": "3",
+      "category": "2",
+      "source": "Capital equipment",
+      "quantity": "600000",
+      "unit": "EUR",
+      "factor": "CAP",
+      "maturity": "",
+      "tonnes": 210.0
+    },
+    {
+      "id": "A06",
+      "scope": "3",
+      "category": "3",
+      "source": "Upstream natural gas",
+      "quantity": "600000",
+      "unit": "kWh",
+      "factor": "UPG",
+      "maturity": "",
+      "tonnes": 21.000000000000004
+    },
+    {
+      "id": "A07",
+      "scope": "3",
+      "category": "3",
+      "source": "Upstream electricity",
+      "quantity": "900000",
+      "unit": "kWh",
+      "factor": "UPE",
+      "maturity": "",
+      "tonnes": 13.5
+    },
+    {
+      "id": "A08",
+      "scope": "3",
+      "category": "3",
+      "source": "Upstream diesel",
+      "quantity": "15000",
+      "unit": "L",
+      "factor": "UPD",
+      "maturity": "",
+      "tonnes": 9.0
+    },
+    {
+      "id": "A09",
+      "scope": "3",
+      "category": "4",
+      "source": "Inbound freight",
+      "quantity": "1500000",
+      "unit": "tkm",
+      "factor": "TRUCK",
+      "maturity": "",
+      "tonnes": 135.0
+    },
+    {
+      "id": "A10",
+      "scope": "3",
+      "category": "5",
+      "source": "Production waste treatment",
+      "quantity": "158232",
+      "unit": "kg",
+      "factor": "WASTE",
+      "maturity": "",
+      "tonnes": 23.7348
+    },
+    {
+      "id": "A11",
+      "scope": "3",
+      "category": "6",
+      "source": "Business travel",
+      "quantity": "100000",
+      "unit": "pkm",
+      "factor": "TRAVEL",
+      "maturity": "",
+      "tonnes": 15.0
+    },
+    {
+      "id": "A12",
+      "scope": "3",
+      "category": "7",
+      "source": "Employee commuting",
+      "quantity": "300000",
+      "unit": "pkm",
+      "factor": "COMMUTE",
+      "maturity": "",
+      "tonnes": 36.0
+    },
+    {
+      "id": "A13",
+      "scope": "3",
+      "category": "9",
+      "source": "Customer paid outbound freight",
+      "quantity": "800000",
+      "unit": "tkm",
+      "factor": "TRUCK",
+      "maturity": "",
+      "tonnes": 72.0
+    },
+    {
+      "id": "A14",
+      "scope": "3",
+      "category": "12",
+      "source": "End of life treatment",
+      "quantity": "967000",
+      "unit": "kg",
+      "factor": "EOL",
+      "maturity": "",
+      "tonnes": 96.7
+    }
+  ],
+  "suppliers": [
+    {
+      "id": "S01",
+      "scope": "3",
+      "category": "1",
+      "source": "Steel supplier A",
+      "quantity": "700000",
+      "unit": "kg",
+      "factor": "STEEL_A",
+      "maturity": "2",
+      "tonnes": 1540.0000000000002
+    },
+    {
+      "id": "S02",
+      "scope": "3",
+      "category": "1",
+      "source": "Steel supplier B",
+      "quantity": "354882",
+      "unit": "kg",
+      "factor": "STEEL_B",
+      "maturity": "4",
+      "tonnes": 496.8348
+    },
+    {
+      "id": "S03",
+      "scope": "3",
+      "category": "1",
+      "source": "Machined hubs supplier C",
+      "quantity": "50000",
+      "unit": "unit",
+      "factor": "HUB",
+      "maturity": "3",
+      "tonnes": 275.0
+    },
+    {
+      "id": "S04",
+      "scope": "3",
+      "category": "1",
+      "source": "Packaging supplier D",
+      "quantity": "50000",
+      "unit": "kg",
+      "factor": "PACK",
+      "maturity": "4",
+      "tonnes": 40.0
+    },
+    {
+      "id": "S05",
+      "scope": "3",
+      "category": "1",
+      "source": "Consumables supplier E",
+      "quantity": "20000",
+      "unit": "kg",
+      "factor": "CONS",
+      "maturity": "1",
+      "tonnes": 60.0
+    },
+    {
+      "id": "S06",
+      "scope": "3",
+      "category": "1",
+      "source": "Services supplier F",
+      "quantity": "200000",
+      "unit": "EUR",
+      "factor": "SERV",
+      "maturity": "2",
+      "tonnes": 24.0
+    }
+  ],
+  "actions": [
+    {
+      "activity_id": "S01",
+      "action": "Lower carbon steel procurement",
+      "reduction_pct": "45",
+      "annual_net_cost_eur": "70000",
+      "owner": "Procurement",
+      "abatement": 693.0000000000001,
+      "macc": 101.010101010101
+    },
+    {
+      "activity_id": "S02",
+      "action": "Steel supplier process improvement",
+      "reduction_pct": "25",
+      "annual_net_cost_eur": "20000",
+      "owner": "Procurement",
+      "abatement": 124.2087,
+      "macc": 161.0193166823258
+    },
+    {
+      "activity_id": "S03",
+      "action": "Hub supplier renewable energy and process changes",
+      "reduction_pct": "20",
+      "annual_net_cost_eur": "10000",
+      "owner": "Supplier quality",
+      "abatement": 55.0,
+      "macc": 181.8181818181818
+    },
+    {
+      "activity_id": "A01",
+      "action": "Gas efficiency programme",
+      "reduction_pct": "25",
+      "annual_net_cost_eur": "-12000",
+      "owner": "Facilities",
+      "abatement": 27.6,
+      "macc": -434.78260869565213
+    },
+    {
+      "activity_id": "A04",
+      "action": "Electricity efficiency programme",
+      "reduction_pct": "20",
+      "annual_net_cost_eur": "-18000",
+      "owner": "Operations",
+      "abatement": 9.0,
+      "macc": -2000.0
+    },
+    {
+      "activity_id": "A09",
+      "action": "Inbound freight consolidation",
+      "reduction_pct": "20",
+      "annual_net_cost_eur": "-8000",
+      "owner": "Logistics",
+      "abatement": 27.0,
+      "macc": -296.2962962962963
+    },
+    {
+      "activity_id": "S04",
+      "action": "Packaging redesign",
+      "reduction_pct": "25",
+      "annual_net_cost_eur": "-4000",
+      "owner": "Engineering",
+      "abatement": 10.0,
+      "macc": -400.0
+    }
+  ],
+  "category1": 2435.8348
+}

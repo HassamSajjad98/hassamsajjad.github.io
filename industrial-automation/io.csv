@@ -1,0 +1,13 @@
+tag,type,function
+StartCmd,DI,Operator request
+StopCmd,DI,Normal stop
+ResetCmd,DI,Fault acknowledgment
+SafetyOK,DI,Status from independent safety system
+DriveFault,DI,Aggregate drive fault
+ZoneOccupied1,DI,Side zone A presence
+ZoneOccupied2,DI,Overhead zone presence
+ZoneOccupied3,DI,Side zone B presence
+ConveyorRun,DO,Conveyor run request
+SpeedCmd1,AO,Zone A speed request
+SpeedCmd2,AO,Overhead speed request
+SpeedCmd3,AO,Zone B speed request

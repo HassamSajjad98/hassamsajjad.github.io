@@ -1,0 +1,7 @@
+process,failure,effect,severity,occurrence,detection,RPN,action
+Cutting,Incorrect blank dimensions,Assembly mismatch,7,4,4,112,First article dimensional inspection
+Forming,Incorrect curvature,Airflow and balance deviation,7,4,5,140,Profile fixture and gauge
+Welding,Weld discontinuity,Structural failure,10,3,5,150,Qualified welding and inspection plan
+Finishing,Sharp edges,Handling injury,7,3,3,63,Deburr and visual inspection
+Balancing,Residual imbalance,Vibration,9,3,4,108,Validated balancing acceptance criteria
+Packaging,Missing traceability,Recall difficulty,6,3,4,72,Barcode verification

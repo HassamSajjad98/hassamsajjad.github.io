@@ -1,0 +1,7 @@
+process,characteristic,method,frequency,owner,reaction
+Incoming,Hub dimensions and material,Certificate and gauge,Each lot,Quality,Quarantine lot
+Cutting,Blank dimensions,Template or caliper,First piece and hourly,Operator,Hold and adjust
+Forming,Blade profile,Profile fixture,First piece and hourly,Operator,Hold and adjust
+Welding,Weld integrity,Approved inspection procedure,Per approved plan,Welding quality,Quarantine and investigate
+Balancing,Residual imbalance,Calibrated balancing machine,Every unit,Quality,Hold and rebalance
+Final,Traceability and appearance,Checklist,Every unit,Quality,Reject or hold
